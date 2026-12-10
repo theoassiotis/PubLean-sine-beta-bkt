@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "BKTComparator.sineBetaLaw",
+      "challenge_module": "Comparator.Main.Challenge",
+      "solution_module": "Comparator.Main.Solution",
+      "signature": "theorem sineBetaLaw (β : ℝ) (hβ : 0 < β) :\n    (∃! P : Measure Configuration, IsSineBeta β P) ∧\n      ∀ P, IsSineBeta β P → HasUnitIntensity P",
+      "signature_token_sha256": "04f5a15aff7ae946debe09e95042753deb2209b7f1bb8c002f0e4243477298e7",
+      "status": "proved",
+      "hypotheses": "See exact signature and CORRESPONDENCE.md"
+    },
+    {
+      "declaration": "BKTComparator.stationarity",
+      "challenge_module": "Comparator.Main.Challenge",
+      "solution_module": "Comparator.Main.Solution",
+      "signature": "theorem stationarity (β : ℝ) (hβ : 0 < β) (P : Measure Configuration)\n    (hP : IsSineBeta β P) (t : ℝ) :\n    P.map (mapConfiguration (Homeomorph.subRight t)) = P",
+      "signature_token_sha256": "b28d43f3dbbf390bdcc2cc99778eda49dc1da8e30cb5b998603e48f413711062",
+      "status": "proved",
+      "hypotheses": "See exact signature and CORRESPONDENCE.md"
+    },
+    {
+      "declaration": "BKTComparator.continuousDensity",
+      "challenge_module": "Comparator.Main.Challenge",
+      "solution_module": "Comparator.Main.Solution",
+      "signature": "theorem continuousDensity (β : ℝ) (hβ : 0 < β) (P : Measure Configuration)\n    (hP : IsSineBeta β P) :\n    ∃! ρ : ℝ × ℝ → ℝ, IsContinuousFactorialTwoPoint P ρ",
+      "signature_token_sha256": "0a0913252d579db7bffcf919954908144a4fdc8b979df2e34ab2b931f5e98483",
+      "status": "proved",
+      "hypotheses": "See exact signature and CORRESPONDENCE.md"
+    },
+    {
+      "declaration": "BKTComparator.theorem11",
+      "challenge_module": "Comparator.Main.Challenge",
+      "solution_module": "Comparator.Main.Solution",
+      "signature": "theorem theorem11 (β : ℝ) (hβ : 0 < β) (P : Measure Configuration)\n    (hP : IsSineBeta β P) (ρ : ℝ × ℝ → ℝ) (hρ : IsContinuousFactorialTwoPoint P ρ) :\n    (β < 2 → (fun r : ℝ => ρ (0, r) - 1 - (-1 / (Real.pi ^ 2 * β * r ^ 2))) =o[atTop]\n      (fun r => Real.rpow r (-2))) ∧\n    (β = 2 → ∀ r : ℝ, 0 < r →\n      ρ (0, r) - 1 = (Real.cos (2 * Real.pi * r) - 1) / (2 * Real.pi ^ 2 * r ^ 2)) ∧\n    (2 < β → (fun r : ℝ => ρ (0, r) - 1 -\n        (2 * Real.Gamma (1 + 2 / β) ^ 2 / Real.rpow (2 * Real.pi) (4 / β)) *\n          Real.cos (2 * Real.pi * r) * Real.rpow r (-4 / β)) =o[atTop]\n      (fun r => Real.rpow r (-4 / β)))",
+      "signature_token_sha256": "76d64f6b0dd0cec5ced6e7cb4bc8a0fe37490e998fd29fea7632c111904e90e7",
+      "status": "proved",
+      "hypotheses": "See exact signature and CORRESPONDENCE.md"
+    },
+    {
+      "declaration": "BKTComparator.proposition33_subcritical",
+      "challenge_module": "Comparator.Fourier.Challenge",
+      "solution_module": "Comparator.Fourier.Solution",
+      "signature": "theorem proposition33_subcritical (a : ℝ) (ha : 0 < a) (ha1 : a < 1) (q : ℝ → Modes)\n    (hq : HasMomentHierarchy a q) (hq0 : ∀ x : ℝ, 1 ≤ x → q x 0 = 1)\n    (hbound : HasAllPowerBounds q 0) :\n    (fun x : ℝ => fourierSeries a (q x) - (-decay a * (x⁻¹) ^ 2))\n      =o[atTop] (fun x : ℝ => x ^ (-2 : ℝ))",
+      "signature_token_sha256": "976aaeb6ac5bdc0866f54c06ccbe258a6067e27b28fbf2a5af2cf6ac6f45327a",
+      "status": "conditional interface",
+      "hypotheses": "See exact signature and CORRESPONDENCE.md"
+    },
+    {
+      "declaration": "BKTComparator.proposition33_supercritical",
+      "challenge_module": "Comparator.Fourier.Challenge",
+      "solution_module": "Comparator.Fourier.Solution",
+      "signature": "theorem proposition33_supercritical (a : ℝ) (ha : 1 < a) (q : ℝ → Modes)\n    (hq : HasMomentHierarchy a q) (hq0 : ∀ x : ℝ, 1 ≤ x → q x 0 = 1)\n    (hbound : HasAllPowerBounds q 0) :\n    ∃ L : ℂ,\n      Tendsto (fun x => scalarIntegratingFactor 1 (decay a) x *\n        (q x 1 - (x : ℂ)⁻¹ * coefficient a 1 1)) atTop (𝓝 L) ∧\n      (fun x : ℝ => fourierSeries a (q x) -\n        2 * (((fourierWeight a 1 : ℝ) : ℂ) * L * exp (I * (x : ℂ))).re * x ^ (-decay a))\n        =o[atTop] (fun x : ℝ => x ^ (-decay a))",
+      "signature_token_sha256": "ea8134d628d17934a93d9c6bfe6d7af627f7f1412f4a597a8fce75a25b5aa98a",
+      "status": "conditional interface",
+      "hypotheses": "See exact signature and CORRESPONDENCE.md"
+    },
+    {
+      "declaration": "BKTComparator.lemma31",
+      "challenge_module": "Comparator.Phase.Challenge",
+      "solution_module": "Comparator.Phase.Solution",
+      "signature": "theorem lemma31 {P : Measure ContinuousPairPath} [IsProbabilityMeasure P]\n    {hB : IsBrownianReal continuousFirstDriver P} {hC : IsBrownianReal continuousSecondDriver P}\n    (hBC : IndepFun (fun w t => continuousFirstDriver t w) (fun w t => continuousSecondDriver t w) P)\n    {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]\n    (a : ℝ) (ha : 0 < a) (ν : ℝ → Measure ℝ)\n    (S : ActualPhaseEntrance (P := P) (hB := hB) (hC := hC) (μ := μ) a ν) (s : ℝ) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ x : ℝ, 1 ≤ x → ∀ n : ℤ,\n      (1 + |(n : ℝ)|) ^ s * ‖phaseMoments ν x n‖ ≤ C",
+      "signature_token_sha256": "4779d536f7c644a2316b77d0ff62466af2121415ccb7f5c5764419b920e01c71",
+      "status": "conditional interface",
+      "hypotheses": "See exact signature and CORRESPONDENCE.md"
+    },
+    {
+      "declaration": "BKTComparator.lemma41",
+      "challenge_module": "Comparator.Continuation.Challenge",
+      "solution_module": "Comparator.Continuation.Solution",
+      "signature": "theorem lemma41 (q : ℝ → ℝ → Modes) (U : ℝ → ℂ)\n    (hdata : HasSineBetaFourierData q)\n    (hentry : ∀ a : ℝ, 1 < a → HasPhaseMarginals (q a) ∧\n      Tendsto (fun x => q a x 1) (𝓝[>] (0 : ℝ)) (𝓝 1))\n    (hdecay : HasUniformFourierDecay q) (hU : HasFirstModeAmplitude q U) :\n    ∃ A : ℂ → ℂ,\n      DifferentiableOn ℂ A {a | 1 < a.re} ∧\n      (∀ a : ℝ, 1 < a → A (a : ℂ) = entranceFourierWeight (a : ℂ) 0 * U a) ∧\n      ∃ (C : ℝ) (M : ℕ), 0 < C ∧\n        ∀ a : ℂ, 3 < a.re → ‖A a‖ ≤ C * (1 + ‖a‖) ^ M",
+      "signature_token_sha256": "da2e848eebd017094ba0eebadacc1e9892e30bb559335cf637dd67526c885f92",
+      "status": "conditional interface",
+      "hypotheses": "See exact signature and CORRESPONDENCE.md"
+    },
+    {
+      "declaration": "BKTComparator.proposition42",
+      "challenge_module": "Comparator.Continuation.Challenge",
+      "solution_module": "Comparator.Continuation.Solution",
+      "signature": "theorem proposition42 (q : ℝ → ℝ → Modes) (U : ℝ → ℂ)\n    (hdata : HasSineBetaFourierData q) (hdecay : HasUniformFourierDecay q)\n    (heven : HasEvenCouplingAsymptotics q) (hU : HasFirstModeAmplitude q U)\n    (hcontinuation : ∃ A : ℂ → ℂ,\n      DifferentiableOn ℂ A {a | 1 < a.re} ∧\n      (∀ a : ℝ, 1 < a → A (a : ℂ) = entranceFourierWeight (a : ℂ) 0 * U a) ∧\n      ∃ (C : ℝ) (M : ℕ), 0 < C ∧\n        ∀ a : ℂ, 3 < a.re → ‖A a‖ ≤ C * (1 + ‖a‖) ^ M) :\n    ∀ a : ℝ, 1 < a → U a = ((Real.Gamma (1 + 1 / a) ^ 2 : ℝ) : ℂ)",
+      "signature_token_sha256": "688e527237a0a4781550c3cf89f32c692b1948a1fd002e72cc516eb1e6a38bc8",
+      "status": "conditional interface",
+      "hypotheses": "See exact signature and CORRESPONDENCE.md"
+    }
+  ]
+}

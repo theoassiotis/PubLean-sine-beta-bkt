@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Comparator.Phase.Challenge",
+  "solution_module": "Comparator.Phase.Solution",
+  "theorem_names": [
+    "BKTComparator.lemma31"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

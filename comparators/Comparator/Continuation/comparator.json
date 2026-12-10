@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Comparator.Continuation.Challenge",
+  "solution_module": "Comparator.Continuation.Solution",
+  "theorem_names": [
+    "BKTComparator.lemma41",
+    "BKTComparator.proposition42"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

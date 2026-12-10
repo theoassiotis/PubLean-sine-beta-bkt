@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Comparator.Fourier.Challenge",
+  "solution_module": "Comparator.Fourier.Solution",
+  "theorem_names": [
+    "BKTComparator.proposition33_subcritical",
+    "BKTComparator.proposition33_supercritical"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

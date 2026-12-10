@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Comparator.Main.Challenge",
+  "solution_module": "Comparator.Main.Solution",
+  "theorem_names": [
+    "BKTComparator.sineBetaLaw",
+    "BKTComparator.stationarity",
+    "BKTComparator.continuousDensity",
+    "BKTComparator.theorem11"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

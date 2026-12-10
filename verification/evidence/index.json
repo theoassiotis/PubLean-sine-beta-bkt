@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-05",
+  "logs": [
+    {
+      "file": "Main.log",
+      "original_sha256": "c98ab48aa6450e0bcc886dac211b442683e70b6b9f793f169376f116885c95f3",
+      "excerpt_sha256": "7896b53d5a629176948dcbdf6b3b820e3b16270d0ec27ed931791a74db274fc1",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Main-axioms.log",
+      "original_sha256": "69ac22bc294fff54c6417945b579f0305a767df5588e787b2982634f0fd2549c",
+      "excerpt_sha256": "69ac22bc294fff54c6417945b579f0305a767df5588e787b2982634f0fd2549c",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Main-replay.log",
+      "original_sha256": "85fd9e93e807b8259c3fc2b3f7c61782901dd2416c3458f95dccd715cf7eb1fe",
+      "excerpt_sha256": "85fd9e93e807b8259c3fc2b3f7c61782901dd2416c3458f95dccd715cf7eb1fe",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Fourier.log",
+      "original_sha256": "0f30833308c39f77ab357b21a6741535ad7c4100f24d52de7686bab32ad1c617",
+      "excerpt_sha256": "73f3312166b7c68872ac93400534c3261d866a3e0beea50407c30504433cf32b",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Fourier-axioms.log",
+      "original_sha256": "bafd933d7df69cbc070248f71658c41aa41a79de06bd285d18576e8009d39cd0",
+      "excerpt_sha256": "bafd933d7df69cbc070248f71658c41aa41a79de06bd285d18576e8009d39cd0",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Fourier-replay.log",
+      "original_sha256": "6dc6836fbbb29f949af0ce3b4c0597579bee03ca7519f530d9ef7379407218e0",
+      "excerpt_sha256": "6dc6836fbbb29f949af0ce3b4c0597579bee03ca7519f530d9ef7379407218e0",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Phase.log",
+      "original_sha256": "c882c210f21f5a7ca0753c79dfa1a64d35ae00d6771afbf20076915f28ecf91a",
+      "excerpt_sha256": "0610d9fb10c4c250031da846aa943e6b5cfab744c5ffe64c3edc06dd3ec5b14c",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Phase-axioms.log",
+      "original_sha256": "75bc24c0090202489fd6dadd6dd1da0116138baa34cb153ca1d57193207cc4ef",
+      "excerpt_sha256": "75bc24c0090202489fd6dadd6dd1da0116138baa34cb153ca1d57193207cc4ef",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Phase-replay.log",
+      "original_sha256": "f71c05abeb271ef8253f2ff7746a4ddaf0626d3c9c802fd32973a6f13d1039a9",
+      "excerpt_sha256": "f71c05abeb271ef8253f2ff7746a4ddaf0626d3c9c802fd32973a6f13d1039a9",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Continuation.log",
+      "original_sha256": "8ad92009a20ca30e2df295294f6a8fd03a9e099a84913f5c997a544ba7ad4241",
+      "excerpt_sha256": "b2adf230bb25c8e8bfc46f7ff0b0ef95b1f363043fcdef47ba757387d8bbd858",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Continuation-axioms.log",
+      "original_sha256": "899f42f54d65254c6b13f6fbcce75e3deb30c25402c24ad5431f42367176f99f",
+      "excerpt_sha256": "899f42f54d65254c6b13f6fbcce75e3deb30c25402c24ad5431f42367176f99f",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Continuation-replay.log",
+      "original_sha256": "987c0c3bea847c78b2b358391ef44d709916d2e894f4a9471bc7b38f12b4db5d",
+      "excerpt_sha256": "987c0c3bea847c78b2b358391ef44d709916d2e894f4a9471bc7b38f12b4db5d",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "default.log",
+      "original_sha256": "89271dfed2643fc56b4bb1b635a532cea5ce06e573b7e811dad67aabe93e7fb3",
+      "excerpt_sha256": "89271dfed2643fc56b4bb1b635a532cea5ce06e573b7e811dad67aabe93e7fb3",
+      "exit_status": 0,
+      "kind": "historical excerpt"
+    },
+    {
+      "file": "Main-independent.log",
+      "original_sha256": "e2689aa8c26dacbf9265d4f859fefbeac603772b327d598f0acd0556f4bbc96b",
+      "excerpt_sha256": "25bf7e34329c1b9fe2a50fcd32c3cc3fc4e8085c06538e614dd3e79d8cbe4017",
+      "exit_status": 1,
+      "kind": "historical excerpt"
+    }
+  ],
+  "excerpt_policy": "Only build completion, comparator kernel verdict, theorem axiom and ordinary replay lines retained. Path-bearing compiler traces, warning details and environment records are omitted. Original SHA-256 values identify the unabridged logs. Original logs remain separate from this source package."
+}
