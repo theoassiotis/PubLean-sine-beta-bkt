@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "tested_source_commit": "3f71c7aa41d572f2cc6bc0a9761f7fb23d9acbbb",
+  "initial_source_commit": "f91549530af519be60b04fc6e137702cbcb08581",
+  "started_utc": "2026-12-10T12:47:51Z",
+  "finished_utc": "2026-12-10T13:12:09Z",
+  "command": "bash scripts/verify.sh",
+  "overall_exit_status": 0,
+  "environment": {
+    "os": "Debian GNU/Linux 13",
+    "kernel": "Linux 6.18.64",
+    "architecture": "x86_64",
+    "lean": "4.35.0",
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "memory_limit_bytes": 17179869184
+  },
+  "dependency_setup": {
+    "public_dependencies_fetched": true,
+    "public_dependency_caches_used": true,
+    "all_public_pins_verified": true,
+    "all_companion_sources_bundled": true,
+    "initial_owned_oleans": 0,
+    "companion_prebuilt_artifacts_used": false
+  },
+  "checks": [
+    {
+      "name": "build",
+      "command": "lake build",
+      "exit_status": 0,
+      "source_log_sha256": "68ad4ec9263a7b42c50c48d689e320c1aa7340fa648b23b7ac8108b9ba2fe507",
+      "excerpt_file": "build.log",
+      "excerpt_sha256": "b64f3acbed699f54183499829c75a6fea6f6d0229f28d8e9b1e1693d91c1e694",
+      "warnings": 152,
+      "lake_jobs": 5814
+    },
+    {
+      "name": "Main-solution",
+      "command": "lake build +Comparator.Main.Solution",
+      "exit_status": 0,
+      "source_log_sha256": "dfabe8b520dc000e6889a187f63ff96627bc31edb405104db9c34928c6589238",
+      "excerpt_file": "Main-solution.log",
+      "excerpt_sha256": "004b0e0aa11739dea59dc092ba5c742b074aa71eae836c6a98938556d5aa7b4b",
+      "warnings": 152,
+      "lake_jobs": 5756
+    },
+    {
+      "name": "Fourier-solution",
+      "command": "lake build +Comparator.Fourier.Solution",
+      "exit_status": 0,
+      "source_log_sha256": "3be13d2a43b36072f55e4b4abcf9762609d6079f76e782571716dd5c30e3a506",
+      "excerpt_file": "Fourier-solution.log",
+      "excerpt_sha256": "3be13d2a43b36072f55e4b4abcf9762609d6079f76e782571716dd5c30e3a506",
+      "warnings": 0,
+      "lake_jobs": 2870
+    },
+    {
+      "name": "Phase-solution",
+      "command": "lake build +Comparator.Phase.Solution",
+      "exit_status": 0,
+      "source_log_sha256": "31b62904a206bd3f1d3d8427af38552c70318b44e360c0e51261663d22d8768a",
+      "excerpt_file": "Phase-solution.log",
+      "excerpt_sha256": "31b62904a206bd3f1d3d8427af38552c70318b44e360c0e51261663d22d8768a",
+      "warnings": 0,
+      "lake_jobs": 4281
+    },
+    {
+      "name": "Continuation-solution",
+      "command": "lake build +Comparator.Continuation.Solution",
+      "exit_status": 0,
+      "source_log_sha256": "209e5b6fc8c0bff2034400b24730f2677c7387eb9fdc9880b10357724c51e803",
+      "excerpt_file": "Continuation-solution.log",
+      "excerpt_sha256": "209e5b6fc8c0bff2034400b24730f2677c7387eb9fdc9880b10357724c51e803",
+      "warnings": 0,
+      "lake_jobs": 3259
+    },
+    {
+      "name": "axioms",
+      "command": "lake env lean verification/Check.lean",
+      "exit_status": 0,
+      "source_log_sha256": "33fbfcaaa2f733705815a914833fd878ee9b7af3c2ddf73206ac625342b37707",
+      "excerpt_file": "axioms.log",
+      "excerpt_sha256": "33fbfcaaa2f733705815a914833fd878ee9b7af3c2ddf73206ac625342b37707",
+      "warnings": 0
+    }
+  ],
+  "compiled_bkt_library_modules": 238,
+  "reported_axiom_declarations": 11,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "changes_from_initial_source": [
+    "Exclude .lake, .git and __pycache__ from distributed TOML configuration checks. Refresh the file-hash inventory."
+  ],
+  "earlier_setup_outcomes": [
+    {
+      "check": "lake exe cache get",
+      "exit_status": 1,
+      "outcome": "Default cache location was read-only."
+    },
+    {
+      "check": "lake exe cache get with writable task-local cache",
+      "exit_status": 143,
+      "outcome": "Downloads repeatedly failed with HTTP proxy 403. The retry was stopped. Existing public dependency artifacts at verified exact pins were restored in isolation."
+    },
+    {
+      "check": "Initial bash scripts/verify.sh",
+      "exit_status": 1,
+      "outcome": "Source checker inspected downloaded dependency TOML files. No project compilation had started. The checker exclusion was corrected before the tested source commit."
+    }
+  ],
+  "evidence_policy": "Build log excerpts retain module compilation/replayed diagnostics and completion lines. Axiom log is copied verbatim. Warning text and local filesystem traces are omitted. Unabridged source-log hashes are recorded above.",
+  "scope": "Compilation, exact-type consumers, source contracts and axiom queries. No new Comparator, standalone export/kernel replay, or independent-kernel run.",
+  "public_dependency_pins": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "4a174c490d8707121c4a9290800489f105d85e07"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+    }
+  ]
+}

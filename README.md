@@ -27,7 +27,7 @@ bash scripts/verify.sh
 bash scripts/verify-comparator.sh --independent
 ```
 
-Comparator requires Linux and Bubblewrap with working user namespaces. There are four suites and nine target declarations. Intentional challenge placeholders are excluded from the default build. [VERIFICATION.md](VERIFICATION.md) describes the commands, and [VERIFICATION_REPORT.md](VERIFICATION_REPORT.md) records historical checks and the scope of the source checks on this snapshot.
+Comparator requires Linux and Bubblewrap with working user namespaces. There are four suites and nine target declarations. Intentional challenge placeholders are excluded from the default build. [VERIFICATION.md](VERIFICATION.md) describes the commands, and [VERIFICATION_REPORT.md](VERIFICATION_REPORT.md) records the clean-checkout build, historical checks and source-contract coverage.
 
 ## Licence
 
