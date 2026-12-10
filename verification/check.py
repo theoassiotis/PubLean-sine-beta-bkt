@@ -77,6 +77,8 @@ def validate():
         m=load(f"vendor/{name}/lake-manifest.json")
         assert {p["name"]:p["rev"] for p in m["packages"] if p["type"]=="git"}==public
     for config in ROOT.rglob("lakefile.toml"):
+        if any(part in {".lake", ".git", "__pycache__"} for part in config.relative_to(ROOT).parts):
+            continue
         parsed=tomllib.loads(config.read_text())
         for dep in parsed.get("require",[]):
             if "path" in dep:
